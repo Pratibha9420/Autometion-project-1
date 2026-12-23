@@ -1,0 +1,5 @@
+2026-12-23 00:01:57 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 00:01:57 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 00:01:57 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 00:01:57 ℹ [INFO] Submitted login form
+2026-12-23 00:01:58 ℹ [INFO] Verified expected login error for lockedOut
