@@ -262,3 +262,5 @@ apply formatting changes across all matched files.
   output directories. The direct Allure commands above use a consistent path.
 - The CI workflow uploads the configured HTML report from
   `reports/html-report/`.
+#   A u t o m e t i o n - p r o j e c t - 1  
+ 
